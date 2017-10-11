@@ -4,7 +4,6 @@ Le regole sono descritte in questo Wiki sono suscettibili di cambiamenti o aggio
 
 Ti chiediamo la cortesia di leggere queste semplici regole:
 
-* [Come partecipare ai progetti](partecipare-ai-progetti)
-
-* [Come contribuire da utente esterno](contribuire-da-esterno)
+* [Come partecipare ai progetti](come-partecipare-ai-progetti)
+* [Come contribuire da utente esterno](come-contribuire-da-esterno)
 * [Regole sui nomi dei repository](regole-nomi-repository)
