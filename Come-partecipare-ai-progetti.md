@@ -1,6 +1,6 @@
 # Checklist rapida
 1. registrati su GitHub e crea un tuo account
-1. invia una mail all'Amministratore dell'organizzazione fablabromagna-org (github@fablabromagna.org) richiedendo la creazione di un nuovo repository e spcificando : 
+1. invia una mail all'Amministratore dell'organizzazione fablabromagna-org (github@fablabromagna.org) richiedendo la creazione di un nuovo repository e specificando : 
   * il nome del repository
   * il nome utente GitHub del project leader
   * eventuali altri nomi utente GitHub per il team di sviluppo
